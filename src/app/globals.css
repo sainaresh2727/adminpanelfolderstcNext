@@ -1,26 +1,134 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
 }
+/* NAVBAR CSS STARTS */
+#navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+    /* background-color: aqua; */
+    }
+#navbar h1{
+    color:#0d4f82;
+    margin: auto 0px;
+    font-weight: bold;
+    font-size: 20px;
+    font-family: "Elms Sans", sans-serif;
+}
+/* NAVBAR CSS ENDS */
+/* SIDE BAR CSS STARTS */
+#asideparent{
+    height: 100vh;
+    width: 190px;
+    /* position: sticky; */
+}
+#dashboardname{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#dashboardname h1{
+    color: white;
+    margin: auto 0px;
+    font-family: "Irish Grover", system-ui;
+    font-size: 30px;
+}
+#sidebarparent{
+    width: 190px;
+    height: 100vh;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    background: linear-gradient(
+    135deg,
+    #020b16 0%,
+    #041a2f 25%,
+    #072b4a 50%,
+    #0a3d66 75%,
+    #0d4f82 100%
+  );
+  position: fixed;
+  top: 0px;
+  left: 0px;
+}
+#sidelinks{
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    color: white;
+}
+.linkssidebar{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    transition: 1s;
+}
+.linkssidebar:hover{
+    color: orangered;
+    transform: translateX(10px);
+}
+.linkicon{
+    font-size: 20px;
+}
+/* SIDE BAR CSS ENDS */
+/* CONTACTED USERS CSS STARTS */
+#userscf{
+    width: 100%;
+    padding: 20px;
+}
+#contactuserstable{
+    width: 100%;
+    padding: 20px;
+    
+}
+tr{
+    border-bottom: 1px solid rgba(255,255,255,0.06);
+    transition: 0.3s ease;
+}
+th{
+    background: linear-gradient(
+      135deg,
+      #0f172a,
+      #1e3a5f
+    );
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+    padding: 10px;
+    text-align: center;
+    color: white;
+    white-space: nowrap;
 }
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+.usersdatas{
+    background: #ffffff;
+    text-align: center;
+    padding: 18px;
+    color: black;
+    font-size: 14px;
+    border-bottom: 1px solid #e5e7eb;
 }
-
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+#deletebtnusers{
+    white-space: nowrap;
+    padding: 8px 12px;
+    background-color: white;
+    border-radius: 12px;
+    color: black;
+    border: solid 1px black;
+    transition: 1s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap:8px
 }
+#deletebtnusers:hover{
+    border: solid 1px transparent;
+    background-color: red;
+    color: white;
+    transform: translateY(-10px);
+}
+/* CONTACTED USERS CSS ENDS */
